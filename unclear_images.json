@@ -1,0 +1,15 @@
+[
+  {
+    "date_time": "2025-08-08T10:00:00Z",
+    "location": "S26.2041, E28.0473",
+    "issuing_authority": "JMPD",
+    "charge_code": "56-02-01",
+    "speed_limit": 60,
+    "alleged_speed": 85,
+    "camera_id": "CAM12345",
+    "File_reference": "REF001",
+    "licence_image": null,
+    "vehicle_image": "REF001.jpg",
+    "Infrastructure_number": "INFRA-001"
+  }
+]
